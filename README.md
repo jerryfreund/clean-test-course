@@ -126,31 +126,16 @@ The front end was originally created using [Create React App](https://create-rea
 
 ## Running Back End Unit Tests
 
-1.  Install the test dependencies.
+1.  Run the tests from `backend/hangry_api` using Python's built-in test runner.
 
-        pip install pytest django_mock_queries six coverage
-
-2.  Run the tests.
-
-        coverage run -m --source=./hangry_api pytest
+        python -m unittest discover -s tests -p "test_*.py" -v
 
     > **Note:** The server should not be running when you run tests.
 
-3.  As a result, you should see something like
+2.  As a result, you should see something like
 
-        ================= test session starts ===================
-        platform linux -- Python 3.8.13, pytest-7.1.2, pluggy-1.0.0
-        rootdir: ./quantic-test-course/backend/hangry_api
-        collected 5 items
-
-        tests/test_DeliveryCost.py ...                     [ 50%]
-        tests/test_SubtotalCost.py ..                      [ 83%]
-        tests/test_Tax.py ...........                      [100%]
-        ================= 5 passed in 0.16s =====================
-
-4.  [Optional] Generate a coverage report:
-
-        coverage report
+        Ran 6 tests in 0.001s
+        OK
 
     Example Report:
 
@@ -300,7 +285,7 @@ The front end was originally created using [Create React App](https://create-rea
 
 ### Unit Testing
 
-Unit testing is implemented in the `backend` directory using [pytest](https://docs.pytest.org/en/7.1.x/getting-started.html).
+Unit testing is implemented in the `backend` directory using Python's built-in [unittest](https://docs.python.org/3/library/unittest.html) framework.
 
 ### Functional Testing
 
